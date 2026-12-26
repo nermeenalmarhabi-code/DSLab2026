@@ -1,4 +1,4 @@
-package CircularLinkedList;
+package CircualrLinkedList;
 
 public class Main {
     public static void main(String[] args) {
@@ -6,11 +6,15 @@ public class Main {
         clist.addFirst(10);
         clist.addFirst(20);
         clist.addLast(30);
-        clist.addLast(40);
+        clist.addLast(70);
+        clist.addLast(40);  //  10 30 70
         clist.removeFirst();
-        System.out.println(clist.getFirst());
+        clist.removeLast();
+        System.out.println(clist.getFirst());//10
+        System.out.println(clist.getLast());//70
+        clist.display(); 
         clist.rotate();
-        System.out.println(clist.getFirst());
+        clist.display(); 
 
 
 
